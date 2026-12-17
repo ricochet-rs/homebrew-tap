@@ -1,15 +1,15 @@
 class Ricochet < Formula
   desc "Put R & Julia in production"
   homepage "https://github.com/ricochet-rs/cli"
-  url "https://github.com/ricochet-rs/cli/archive/refs/tags/v1.6.0.tar.gz"
-  sha256 "83c70d156f07a90efaf8a20f28cfc652712ef6718a3479f50158754d28362d17"
+  url "https://github.com/ricochet-rs/cli/archive/refs/tags/v1.6.1.tar.gz"
+  sha256 "a8c04523e0244fdcc17f46f2902c216ea0c6b50d4800115d8b790b45b5424c5d"
   license "AGPL-3.0-or-later"
   head "https://github.com/ricochet-rs/cli.git", branch: "main"
 
   # Private dependency - fetched separately with auth
   resource "ricochet-core" do
     url "https://github.com/ricochet-rs/ricochet.git",
-        revision: "2c4267e762e108874c3dbc3974f233ad89a14d0b",
+        revision: "72960617402b648273cb9ec8761d7a487c249c2a",
         using: :git
   end
 
