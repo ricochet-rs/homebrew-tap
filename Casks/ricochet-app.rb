@@ -1,6 +1,6 @@
 cask "ricochet-app" do
-  version "0.2.0"
-  sha256 "ca44ab8c56c089c0949c74f8ae96dfdd492541a41245031cf81a2ecfbf3b6f9e"
+  version "0.3.0"
+  sha256 "6fa94b2a0a37e986d7dd601115fc0e9b0268c2f79638ea887e9bb9cee05a48f6"
 
   url "https://github.com/ricochet-rs/app/releases/download/v#{version}/ricochet-#{version}.dmg",
       verified: "github.com/ricochet-rs/app/"
